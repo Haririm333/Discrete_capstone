@@ -1,0 +1,626 @@
+[
+  {
+    "id": "Q01",
+    "type": "mcq_classify",
+    "difficulty": "easy",
+    "section": "A",
+    "topics": ["equivalence", "dpll"],
+    "prompt": "Classify the formula p | ~p as a Tautology, Contradiction, or Contingency.",
+    "expression": "p | ~p",
+    "options": ["Tautology", "Contradiction", "Contingency"]
+  },
+  {
+    "id": "Q02",
+    "type": "mcq_classify",
+    "difficulty": "easy",
+    "section": "A",
+    "topics": ["dpll"],
+    "prompt": "Classify the formula p & ~p as a Tautology, Contradiction, or Contingency.",
+    "expression": "p & ~p",
+    "options": ["Tautology", "Contradiction", "Contingency"]
+  },
+  {
+    "id": "Q03",
+    "type": "mcq_classify",
+    "difficulty": "easy",
+    "section": "A",
+    "topics": ["equivalence"],
+    "prompt": "Classify the formula p -> (q -> p) as a Tautology, Contradiction, or Contingency.",
+    "expression": "p -> (q -> p)",
+    "options": ["Tautology", "Contradiction", "Contingency"]
+  },
+  {
+    "id": "Q04",
+    "type": "mcq_classify",
+    "difficulty": "medium",
+    "section": "A",
+    "topics": ["equivalence", "dpll"],
+    "prompt": "Classify the formula (p -> q) & p & ~q as a Tautology, Contradiction, or Contingency.",
+    "expression": "(p -> q) & p & ~q",
+    "options": ["Tautology", "Contradiction", "Contingency"]
+  },
+  {
+    "id": "Q05",
+    "type": "mcq_classify",
+    "difficulty": "medium",
+    "section": "A",
+    "topics": ["equivalence"],
+    "prompt": "Classify the biconditional ~(p & q) <-> (~p | ~q) as a Tautology, Contradiction, or Contingency.",
+    "expression": "~(p & q) <-> (~p | ~q)",
+    "options": ["Tautology", "Contradiction", "Contingency"]
+  },
+  {
+    "id": "Q06",
+    "type": "mcq_classify",
+    "difficulty": "medium",
+    "section": "A",
+    "topics": ["dpll"],
+    "prompt": "Classify the formula (p -> q) & p as a Tautology, Contradiction, or Contingency.",
+    "expression": "(p -> q) & p",
+    "options": ["Tautology", "Contradiction", "Contingency"]
+  },
+  {
+    "id": "Q07",
+    "type": "mcq_classify",
+    "difficulty": "hard",
+    "section": "A",
+    "topics": ["validity", "equivalence"],
+    "prompt": "Classify Peirce's Law ((p -> q) -> p) -> p as a Tautology, Contradiction, or Contingency.",
+    "expression": "((p -> q) -> p) -> p",
+    "options": ["Tautology", "Contradiction", "Contingency"]
+  },
+  {
+    "id": "Q08",
+    "type": "mcq_classify",
+    "difficulty": "hard",
+    "section": "A",
+    "topics": ["dpll", "validity"],
+    "prompt": "Classify ((p -> q) & (q -> r)) -> (p -> r) as a Tautology, Contradiction, or Contingency.",
+    "expression": "((p -> q) & (q -> r)) -> (p -> r)",
+    "options": ["Tautology", "Contradiction", "Contingency"]
+  },
+  {
+    "id": "Q09",
+    "type": "truth_table",
+    "difficulty": "easy",
+    "section": "A",
+    "topics": ["validity", "equivalence"],
+    "prompt": "Complete the truth table (including the intermediate sub-expression p -> q) for: (p -> q) & p",
+    "expression": "(p -> q) & p"
+  },
+  {
+    "id": "Q10",
+    "type": "truth_table",
+    "difficulty": "easy",
+    "section": "A",
+    "topics": ["equivalence"],
+    "prompt": "Complete the truth table (including intermediate sub-expressions) for: ~(p & q)",
+    "expression": "~(p & q)"
+  },
+  {
+    "id": "Q11",
+    "type": "truth_table",
+    "difficulty": "easy",
+    "section": "A",
+    "topics": ["equivalence"],
+    "prompt": "Complete the truth table (including intermediate sub-expressions) for: ~p | q",
+    "expression": "~p | q"
+  },
+  {
+    "id": "Q12",
+    "type": "truth_table",
+    "difficulty": "medium",
+    "section": "A",
+    "topics": ["equivalence", "validity"],
+    "prompt": "Complete the truth table (including intermediate sub-expressions) for: p <-> (q | ~p)",
+    "expression": "p <-> (q | ~p)"
+  },
+  {
+    "id": "Q13",
+    "type": "truth_table",
+    "difficulty": "medium",
+    "section": "A",
+    "topics": ["normal_forms", "validity"],
+    "prompt": "Complete the truth table (including intermediate sub-expressions) for: (p | q) & (~p | q)",
+    "expression": "(p | q) & (~p | q)"
+  },
+  {
+    "id": "Q14",
+    "type": "truth_table",
+    "difficulty": "medium",
+    "section": "A",
+    "topics": ["validity"],
+    "prompt": "Complete the truth table (including intermediate sub-expressions) for: ~(p -> (q & r))",
+    "expression": "~(p -> (q & r))"
+  },
+  {
+    "id": "Q15",
+    "type": "truth_table",
+    "difficulty": "hard",
+    "section": "A",
+    "topics": ["validity", "equivalence"],
+    "prompt": "Complete the truth table (including intermediate sub-expressions) for: (p -> q) & (q -> r)",
+    "expression": "(p -> q) & (q -> r)"
+  },
+  {
+    "id": "Q16",
+    "type": "truth_table",
+    "difficulty": "hard",
+    "section": "A",
+    "topics": ["equivalence", "validity"],
+    "prompt": "Complete the truth table (including intermediate sub-expressions) for: (p | q) -> (p & r)",
+    "expression": "(p | q) -> (p & r)"
+  },
+  {
+    "id": "Q17",
+    "type": "equivalence",
+    "difficulty": "easy",
+    "section": "A",
+    "topics": ["equivalence"],
+    "prompt": "Are A: p -> q and B: ~p | q logically equivalent?",
+    "expr_a": "p -> q",
+    "expr_b": "~p | q",
+    "options": ["Yes", "No"]
+  },
+  {
+    "id": "Q18",
+    "type": "equivalence",
+    "difficulty": "easy",
+    "section": "A",
+    "topics": ["equivalence"],
+    "prompt": "Are A: ~(p & q) and B: ~p | ~q logically equivalent (De Morgan's Law)?",
+    "expr_a": "~(p & q)",
+    "expr_b": "~p | ~q",
+    "options": ["Yes", "No"]
+  },
+  {
+    "id": "Q19",
+    "type": "equivalence",
+    "difficulty": "easy",
+    "section": "A",
+    "topics": ["equivalence"],
+    "prompt": "Are A: p -> q and B: q -> p logically equivalent (Implication vs Converse)?",
+    "expr_a": "p -> q",
+    "expr_b": "q -> p",
+    "options": ["Yes", "No"]
+  },
+  {
+    "id": "Q20",
+    "type": "equivalence",
+    "difficulty": "medium",
+    "section": "A",
+    "topics": ["equivalence"],
+    "prompt": "Are A: p -> q and B: ~q -> ~p logically equivalent (Contrapositive)?",
+    "expr_a": "p -> q",
+    "expr_b": "~q -> ~p",
+    "options": ["Yes", "No"]
+  },
+  {
+    "id": "Q21",
+    "type": "equivalence",
+    "difficulty": "medium",
+    "section": "A",
+    "topics": ["equivalence", "normal_forms"],
+    "prompt": "Are A: p | (q & r) and B: (p | q) & (p | r) logically equivalent?",
+    "expr_a": "p | (q & r)",
+    "expr_b": "(p | q) & (p | r)",
+    "options": ["Yes", "No"]
+  },
+  {
+    "id": "Q22",
+    "type": "equivalence",
+    "difficulty": "medium",
+    "section": "A",
+    "topics": ["equivalence"],
+    "prompt": "Are A: ~(p -> q) and B: ~p -> ~q logically equivalent?",
+    "expr_a": "~(p -> q)",
+    "expr_b": "~p -> ~q",
+    "options": ["Yes", "No"]
+  },
+  {
+    "id": "Q23",
+    "type": "equivalence",
+    "difficulty": "hard",
+    "section": "A",
+    "topics": ["equivalence", "normal_forms"],
+    "prompt": "Are A: p <-> q and B: (p & q) | (~p & ~q) logically equivalent?",
+    "expr_a": "p <-> q",
+    "expr_b": "(p & q) | (~p & ~q)",
+    "options": ["Yes", "No"]
+  },
+  {
+    "id": "Q24",
+    "type": "equivalence",
+    "difficulty": "hard",
+    "section": "A",
+    "topics": ["equivalence"],
+    "prompt": "Are A: (p -> q) -> r and B: p -> (q -> r) logically equivalent?",
+    "expr_a": "(p -> q) -> r",
+    "expr_b": "p -> (q -> r)",
+    "options": ["Yes", "No"]
+  },
+  {
+    "id": "Q25",
+    "type": "argument_validity",
+    "difficulty": "easy",
+    "section": "B",
+    "topics": ["validity", "deduction"],
+    "prompt": "Determine if the argument (Modus Ponens) is Valid or Invalid. If Invalid, give a counterexample row.",
+    "premises": ["p -> q", "p"],
+    "conclusion": "q"
+  },
+  {
+    "id": "Q26",
+    "type": "argument_validity",
+    "difficulty": "easy",
+    "section": "B",
+    "topics": ["validity"],
+    "prompt": "Determine if the argument (Affirming the Consequent) is Valid or Invalid. If Invalid, give a counterexample row.",
+    "premises": ["p -> q", "q"],
+    "conclusion": "p"
+  },
+  {
+    "id": "Q27",
+    "type": "argument_validity",
+    "difficulty": "easy",
+    "section": "B",
+    "topics": ["validity", "deduction"],
+    "prompt": "Determine if the argument (Modus Tollens) is Valid or Invalid. If Invalid, give a counterexample row.",
+    "premises": ["p -> q", "~q"],
+    "conclusion": "~p"
+  },
+  {
+    "id": "Q28",
+    "type": "argument_validity",
+    "difficulty": "medium",
+    "section": "B",
+    "topics": ["validity"],
+    "prompt": "Determine if the argument (Denying the Antecedent) is Valid or Invalid. If Invalid, give a counterexample row.",
+    "premises": ["p -> q", "~p"],
+    "conclusion": "~q"
+  },
+  {
+    "id": "Q29",
+    "type": "argument_validity",
+    "difficulty": "medium",
+    "section": "B",
+    "topics": ["validity", "deduction"],
+    "prompt": "Determine if the argument (Hypothetical Syllogism) is Valid or Invalid. If Invalid, give a counterexample row.",
+    "premises": ["p -> q", "q -> r"],
+    "conclusion": "p -> r"
+  },
+  {
+    "id": "Q30",
+    "type": "argument_validity",
+    "difficulty": "medium",
+    "section": "B",
+    "topics": ["validity", "deduction"],
+    "prompt": "Determine if the argument (Disjunctive Syllogism) is Valid or Invalid. If Invalid, give a counterexample row.",
+    "premises": ["p | q", "~p"],
+    "conclusion": "q"
+  },
+  {
+    "id": "Q31",
+    "type": "argument_validity",
+    "difficulty": "hard",
+    "section": "B",
+    "topics": ["validity"],
+    "prompt": "Determine if the argument is Valid or Invalid. If Invalid, give a counterexample row.",
+    "premises": ["p -> (q | r)", "~q", "p"],
+    "conclusion": "r"
+  },
+  {
+    "id": "Q32",
+    "type": "argument_validity",
+    "difficulty": "hard",
+    "section": "B",
+    "topics": ["validity"],
+    "prompt": "Determine if the argument is Valid or Invalid. If Invalid, give a counterexample row.",
+    "premises": ["p | q", "q -> r", "~r"],
+    "conclusion": "~p"
+  },
+  {
+    "id": "Q33",
+    "type": "find_model",
+    "difficulty": "easy",
+    "section": "A",
+    "topics": ["dpll"],
+    "prompt": "Find a satisfying truth assignment (model) for: (p -> q) & p",
+    "expression": "(p -> q) & p"
+  },
+  {
+    "id": "Q34",
+    "type": "find_model",
+    "difficulty": "easy",
+    "section": "A",
+    "topics": ["dpll"],
+    "prompt": "Find a satisfying truth assignment (model) for: (p | q) & ~p",
+    "expression": "(p | q) & ~p"
+  },
+  {
+    "id": "Q35",
+    "type": "find_model",
+    "difficulty": "easy",
+    "section": "A",
+    "topics": ["dpll"],
+    "prompt": "Find a satisfying truth assignment (model) for: p <-> q",
+    "expression": "p <-> q"
+  },
+  {
+    "id": "Q36",
+    "type": "find_model",
+    "difficulty": "medium",
+    "section": "A",
+    "topics": ["dpll", "normal_forms"],
+    "prompt": "Find a satisfying truth assignment (model) for the 3-variable formula: ~(p -> (q & r))",
+    "expression": "~(p -> (q & r))"
+  },
+  {
+    "id": "Q37",
+    "type": "find_model",
+    "difficulty": "medium",
+    "section": "A",
+    "topics": ["dpll", "normal_forms"],
+    "prompt": "Find a satisfying truth assignment (model) for the CNF instance: (p | q) & (~p | r) & (~q | ~r)",
+    "expression": "(p | q) & (~p | r) & (~q | ~r)"
+  },
+  {
+    "id": "Q38",
+    "type": "find_model",
+    "difficulty": "medium",
+    "section": "A",
+    "topics": ["dpll"],
+    "prompt": "Find a satisfying truth assignment (model) for: (p -> q) & (q -> r) & ~r",
+    "expression": "(p -> q) & (q -> r) & ~r"
+  },
+  {
+    "id": "Q39",
+    "type": "find_model",
+    "difficulty": "hard",
+    "section": "A",
+    "topics": ["dpll", "normal_forms"],
+    "prompt": "Find a satisfying truth assignment (model) for the 4-variable SAT instance: (p | q) & (~p | r) & (~r | s) & ~q & s",
+    "expression": "(p | q) & (~p | r) & (~r | s) & ~q & s"
+  },
+  {
+    "id": "Q40",
+    "type": "find_model",
+    "difficulty": "hard",
+    "section": "A",
+    "topics": ["dpll", "normal_forms"],
+    "prompt": "Find a satisfying truth assignment (model) for: (p <-> ~q) & (q -> r) & (r -> ~s) & s",
+    "expression": "(p <-> ~q) & (q -> r) & (r -> ~s) & s"
+  },
+  {
+    "id": "Q41",
+    "type": "normal_form",
+    "difficulty": "easy",
+    "section": "B",
+    "topics": ["normal_forms"],
+    "prompt": "Convert the formula (p -> q) & p to Conjunctive Normal Form (CNF).",
+    "expression": "(p -> q) & p",
+    "target_form": "CNF"
+  },
+  {
+    "id": "Q42",
+    "type": "normal_form",
+    "difficulty": "easy",
+    "section": "B",
+    "topics": ["normal_forms"],
+    "prompt": "Convert the formula ~(p & q) to Conjunctive Normal Form (CNF).",
+    "expression": "~(p & q)",
+    "target_form": "CNF"
+  },
+  {
+    "id": "Q43",
+    "type": "normal_form",
+    "difficulty": "easy",
+    "section": "B",
+    "topics": ["normal_forms"],
+    "prompt": "Convert the formula p & (q | r) to Disjunctive Normal Form (DNF).",
+    "expression": "p & (q | r)",
+    "target_form": "DNF"
+  },
+  {
+    "id": "Q44",
+    "type": "normal_form",
+    "difficulty": "medium",
+    "section": "B",
+    "topics": ["normal_forms"],
+    "prompt": "Convert the formula p | (q & r) to Conjunctive Normal Form (CNF).",
+    "expression": "p | (q & r)",
+    "target_form": "CNF"
+  },
+  {
+    "id": "Q45",
+    "type": "normal_form",
+    "difficulty": "medium",
+    "section": "B",
+    "topics": ["normal_forms"],
+    "prompt": "Convert the formula ~(p -> (q & r)) to Disjunctive Normal Form (DNF).",
+    "expression": "~(p -> (q & r))",
+    "target_form": "DNF"
+  },
+  {
+    "id": "Q46",
+    "type": "normal_form",
+    "difficulty": "medium",
+    "section": "B",
+    "topics": ["normal_forms"],
+    "prompt": "Convert the biconditional p <-> q to Conjunctive Normal Form (CNF).",
+    "expression": "p <-> q",
+    "target_form": "CNF"
+  },
+  {
+    "id": "Q47",
+    "type": "normal_form",
+    "difficulty": "hard",
+    "section": "B",
+    "topics": ["normal_forms"],
+    "prompt": "Convert the formula (p | q) -> (r & s) to Conjunctive Normal Form (CNF).",
+    "expression": "(p | q) -> (r & s)",
+    "target_form": "CNF"
+  },
+  {
+    "id": "Q48",
+    "type": "normal_form",
+    "difficulty": "hard",
+    "section": "B",
+    "topics": ["normal_forms"],
+    "prompt": "Convert the formula (p -> q) & (q -> r) to Disjunctive Normal Form (DNF).",
+    "expression": "(p -> q) & (q -> r)",
+    "target_form": "DNF"
+  },
+  {
+    "id": "Q49",
+    "type": "simplify",
+    "difficulty": "easy",
+    "section": "B",
+    "topics": ["equivalence"],
+    "prompt": "Simplify ~~(p & q) to an equivalent formula with fewer operators.",
+    "expression": "~~(p & q)"
+  },
+  {
+    "id": "Q50",
+    "type": "simplify",
+    "difficulty": "easy",
+    "section": "B",
+    "topics": ["equivalence"],
+    "prompt": "Simplify (p & q) & (p & q) to an equivalent formula with fewer operators.",
+    "expression": "(p & q) & (p & q)"
+  },
+  {
+    "id": "Q51",
+    "type": "simplify",
+    "difficulty": "easy",
+    "section": "B",
+    "topics": ["equivalence"],
+    "prompt": "Simplify (p | ~p) & q to an equivalent formula with fewer operators.",
+    "expression": "(p | ~p) & q"
+  },
+  {
+    "id": "Q52",
+    "type": "simplify",
+    "difficulty": "medium",
+    "section": "B",
+    "topics": ["equivalence"],
+    "prompt": "Simplify ~(~~p | ~~q) to an equivalent formula with fewer operators.",
+    "expression": "~(~~p | ~~q)"
+  },
+  {
+    "id": "Q53",
+    "type": "simplify",
+    "difficulty": "medium",
+    "section": "B",
+    "topics": ["equivalence"],
+    "prompt": "Simplify ~~p -> (q & ~q) to an equivalent formula with fewer operators.",
+    "expression": "~~p -> (q & ~q)"
+  },
+  {
+    "id": "Q54",
+    "type": "simplify",
+    "difficulty": "medium",
+    "section": "B",
+    "topics": ["equivalence"],
+    "prompt": "Simplify (p & ~p) | (q & r) to an equivalent formula with fewer operators.",
+    "expression": "(p & ~p) | (q & r)"
+  },
+  {
+    "id": "Q55",
+    "type": "simplify",
+    "difficulty": "hard",
+    "section": "B",
+    "topics": ["equivalence", "normal_forms"],
+    "prompt": "Simplify ~(~p -> ~(q | r)) to an equivalent formula with fewer operators.",
+    "expression": "~(~p -> ~(q | r))"
+  },
+  {
+    "id": "Q56",
+    "type": "simplify",
+    "difficulty": "hard",
+    "section": "B",
+    "topics": ["equivalence"],
+    "prompt": "Simplify ((p -> p) & (q | ~q)) & (r & r) to an equivalent formula with fewer operators.",
+    "expression": "((p -> p) & (q | ~q)) & (r & r)"
+  },
+  {
+    "id": "Q57",
+    "type": "proof",
+    "difficulty": "easy",
+    "section": "B",
+    "topics": ["deduction", "validity"],
+    "prompt": "Prove q from the premises p -> q and p using formal inference rules.",
+    "premises": ["p -> q", "p"],
+    "conclusion": "q"
+  },
+  {
+    "id": "Q58",
+    "type": "proof",
+    "difficulty": "easy",
+    "section": "B",
+    "topics": ["deduction", "validity"],
+    "prompt": "Prove ~p from the premises p -> q and ~q using formal inference rules.",
+    "premises": ["p -> q", "~q"],
+    "conclusion": "~p"
+  },
+  {
+    "id": "Q59",
+    "type": "proof",
+    "difficulty": "easy",
+    "section": "B",
+    "topics": ["deduction", "validity"],
+    "prompt": "Prove q from the premises p | q and ~p using formal inference rules.",
+    "premises": ["p | q", "~p"],
+    "conclusion": "q"
+  },
+  {
+    "id": "Q60",
+    "type": "proof",
+    "difficulty": "medium",
+    "section": "B",
+    "topics": ["deduction", "validity"],
+    "prompt": "Prove r from the premises p -> q, q -> r, and p using formal inference rules.",
+    "premises": ["p -> q", "q -> r", "p"],
+    "conclusion": "r"
+  },
+  {
+    "id": "Q61",
+    "type": "proof",
+    "difficulty": "medium",
+    "section": "B",
+    "topics": ["deduction", "validity"],
+    "prompt": "Prove r from the premises p & q and q -> r using formal inference rules.",
+    "premises": ["p & q", "q -> r"],
+    "conclusion": "r"
+  },
+  {
+    "id": "Q62",
+    "type": "proof",
+    "difficulty": "medium",
+    "section": "B",
+    "topics": ["deduction", "validity"],
+    "prompt": "Prove r from the premises p | q, ~p, and q -> r using formal inference rules.",
+    "premises": ["p | q", "~p", "q -> r"],
+    "conclusion": "r"
+  },
+  {
+    "id": "Q63",
+    "type": "proof",
+    "difficulty": "hard",
+    "section": "B",
+    "topics": ["deduction", "validity"],
+    "prompt": "Prove ~p from the premises p -> q, q -> r, and ~r using formal inference rules.",
+    "premises": ["p -> q", "q -> r", "~r"],
+    "conclusion": "~p"
+  },
+  {
+    "id": "Q64",
+    "type": "proof",
+    "difficulty": "hard",
+    "section": "B",
+    "topics": ["deduction", "validity"],
+    "prompt": "Prove p & r from the premises p & ~~q and q -> r using formal inference rules.",
+    "premises": ["p & ~~q", "q -> r"],
+    "conclusion": "p & r"
+  }
+]

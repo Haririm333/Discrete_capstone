@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.db
+*.sqlite3
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+node_modules/
+
+# Environment / Vercel
+.env
+.env.local
+.vercel/
+
+# Large generated report PNGs (kept locally)
+report_assets/
+screenshots/

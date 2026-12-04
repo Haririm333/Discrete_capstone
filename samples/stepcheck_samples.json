@@ -1,0 +1,180 @@
+{
+  "questions": [
+    {
+      "id": "Q_EQ_DEMORGAN",
+      "title": "Prove ~(p -> q) <-> (p & ~q)",
+      "type": "equivalence_proof",
+      "prompt": "Prove using propositional logic laws that ~(p -> q) is logically equivalent to p & ~q.",
+      "start_expr": "~(p -> q)",
+      "answer_key": "p & ~q",
+      "rubric": {
+        "step_marks": 4.0,
+        "method_marks": 2.0,
+        "final_answer_marks": 2.0,
+        "presentation_marks": 1.0,
+        "unjustified_partial_ratio": 0.5
+      }
+    },
+    {
+      "id": "Q_SET_DEMORGAN",
+      "title": "Set Identity: (A U B)' = A' & B'",
+      "type": "set_identity",
+      "prompt": "Prove De Morgan's Law for sets: (A U B)' = A' ∩ B'.",
+      "start_expr": "(A U B)'",
+      "answer_key": "A' & B'",
+      "rubric": {
+        "step_marks": 4.0,
+        "method_marks": 2.0,
+        "final_answer_marks": 2.0,
+        "presentation_marks": 1.0,
+        "unjustified_partial_ratio": 0.5
+      }
+    },
+    {
+      "id": "Q_DED_SYLLOGISM",
+      "title": "Formal Deduction: p -> q, q -> r, p |- r",
+      "type": "deduction_proof",
+      "prompt": "Derive r from premises p -> q, q -> r, and p citing inference rules and line numbers.",
+      "premises": ["p -> q", "q -> r", "p"],
+      "conclusion": "r",
+      "answer_key": "r",
+      "rubric": {
+        "step_marks": 4.0,
+        "method_marks": 2.0,
+        "final_answer_marks": 2.0,
+        "presentation_marks": 1.0,
+        "unjustified_partial_ratio": 0.5
+      }
+    },
+    {
+      "id": "Q_CNF_CONV",
+      "title": "CNF Conversion: p -> (q & r)",
+      "type": "normal_form_steps",
+      "prompt": "Convert p -> (q & r) into Conjunctive Normal Form (CNF) showing every rewrite step.",
+      "start_expr": "p -> (q & r)",
+      "answer_key": "(~p | q) & (~p | r)",
+      "target_form": "CNF",
+      "rubric": {
+        "step_marks": 4.0,
+        "method_marks": 2.0,
+        "final_answer_marks": 2.0,
+        "presentation_marks": 1.0,
+        "unjustified_partial_ratio": 0.5
+      }
+    },
+    {
+      "id": "Q_BOOL_SIMP",
+      "title": "Boolean Algebra Simplification: (a + b)' * a' = (a + b)'",
+      "type": "boolean_algebra",
+      "prompt": "Simplify the Boolean expression ((a + b) * a)' to a' + (a + b)' using Boolean laws.",
+      "start_expr": "a' * (a + b)'",
+      "answer_key": "(a + b)'",
+      "rubric": {
+        "step_marks": 4.0,
+        "method_marks": 2.0,
+        "final_answer_marks": 2.0,
+        "presentation_marks": 1.0,
+        "unjustified_partial_ratio": 0.5
+      }
+    }
+  ],
+  "scripts": [
+    {
+      "id": "S01_Correct",
+      "student_id": "STU-101",
+      "student_name": "Aarav Mehta",
+      "question_id": "Q_EQ_DEMORGAN",
+      "lines": [
+        { "line_num": 1, "formula": "~(~p | q)", "cited_law": "Implication Elimination" },
+        { "line_num": 2, "formula": "~(~p) & ~q", "cited_law": "De Morgan" },
+        { "line_num": 3, "formula": "p & ~q", "cited_law": "Double Negation" }
+      ]
+    },
+    {
+      "id": "S02_Wrong_DeMorgan",
+      "student_id": "STU-102",
+      "student_name": "Diya Nair",
+      "question_id": "Q_EQ_DEMORGAN",
+      "lines": [
+        { "line_num": 1, "formula": "~(~p | q)", "cited_law": "Implication Elimination" },
+        { "line_num": 2, "formula": "~(~p) | ~q", "cited_law": "De Morgan" },
+        { "line_num": 3, "formula": "p | ~q", "cited_law": "Double Negation" }
+      ]
+    },
+    {
+      "id": "S03_Skipped_Step",
+      "student_id": "STU-103",
+      "student_name": "Rohan Verma",
+      "question_id": "Q_EQ_DEMORGAN",
+      "lines": [
+        { "line_num": 1, "formula": "p & ~q", "cited_law": "" }
+      ]
+    },
+    {
+      "id": "S04_Wrong_Law_Cited",
+      "student_id": "STU-104",
+      "student_name": "Sneha Iyer",
+      "question_id": "Q_EQ_DEMORGAN",
+      "lines": [
+        { "line_num": 1, "formula": "~(~p | q)", "cited_law": "Implication Elimination" },
+        { "line_num": 2, "formula": "~(~p) & ~q", "cited_law": "Distributive" },
+        { "line_num": 3, "formula": "p & ~q", "cited_law": "Double Negation" }
+      ]
+    },
+    {
+      "id": "S05_Syntax_Error",
+      "student_id": "STU-105",
+      "student_name": "Kabir Rao",
+      "question_id": "Q_EQ_DEMORGAN",
+      "lines": [
+        { "line_num": 1, "formula": "~(~p | q", "cited_law": "Implication Elimination" },
+        { "line_num": 2, "formula": "p & ~q", "cited_law": "De Morgan" }
+      ]
+    },
+    {
+      "id": "S06_Set_DeMorgan_Correct",
+      "student_id": "STU-106",
+      "student_name": "Ananya Sen",
+      "question_id": "Q_SET_DEMORGAN",
+      "lines": [
+        { "line_num": 1, "formula": "(A U B)'", "cited_law": "Given" },
+        { "line_num": 2, "formula": "A' ∩ B'", "cited_law": "De Morgan" }
+      ]
+    },
+    {
+      "id": "S07_Deduction_Correct",
+      "student_id": "STU-107",
+      "student_name": "Vikram Joshi",
+      "question_id": "Q_DED_SYLLOGISM",
+      "lines": [
+        { "line_num": 1, "formula": "p -> q", "cited_law": "Premise", "cited_lines": [] },
+        { "line_num": 2, "formula": "q -> r", "cited_law": "Premise", "cited_lines": [] },
+        { "line_num": 3, "formula": "p", "cited_law": "Premise", "cited_lines": [] },
+        { "line_num": 4, "formula": "p -> r", "cited_law": "Hypothetical Syllogism", "cited_lines": [1, 2] },
+        { "line_num": 5, "formula": "r", "cited_law": "Modus Ponens", "cited_lines": [4, 3] }
+      ]
+    },
+    {
+      "id": "S08_CNF_Steps_Correct",
+      "student_id": "STU-108",
+      "student_name": "Meera Kulkarni",
+      "question_id": "Q_CNF_CONV",
+      "lines": [
+        { "line_num": 1, "formula": "~p | (q & r)", "cited_law": "Implication Elimination" },
+        { "line_num": 2, "formula": "(~p | q) & (~p | r)", "cited_law": "Distributive" }
+      ]
+    },
+    {
+      "id": "S09_Bool_Simp_Correct",
+      "student_id": "STU-109",
+      "student_name": "Arjun Das",
+      "question_id": "Q_BOOL_SIMP",
+      "lines": [
+        { "line_num": 1, "formula": "a' * (a' * b')", "cited_law": "De Morgan" },
+        { "line_num": 2, "formula": "(a' * a') * b'", "cited_law": "Associative" },
+        { "line_num": 3, "formula": "a' * b'", "cited_law": "Idempotent" },
+        { "line_num": 4, "formula": "(a + b)'", "cited_law": "De Morgan" }
+      ]
+    }
+  ]
+}
