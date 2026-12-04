@@ -16,6 +16,8 @@ from typing import Any, Dict, List, Optional
 
 from fastapi import Depends, FastAPI, HTTPException, Response
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 from sqlalchemy.orm import Session
 
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -619,3 +621,21 @@ def api_export_student_pdf(script_id: str, db: Session = Depends(get_db)) -> Res
         media_type="application/pdf",
         headers={"Content-Disposition": f'attachment; filename="StepCheck_Feedback_{script_id}.pdf"'},
     )
+
+
+# Serve built Vite frontend (used in production / Vercel deployment)
+_FRONTEND_DIST = os.path.join(PROJECT_ROOT, "frontend", "dist")
+_FRONTEND_ASSETS = os.path.join(_FRONTEND_DIST, "assets")
+if os.path.isdir(_FRONTEND_ASSETS):
+    app.mount("/assets", StaticFiles(directory=_FRONTEND_ASSETS), name="frontend_assets")
+
+
+@app.get("/{full_path:path}")
+def serve_spa(full_path: str) -> Response:
+    if full_path.startswith("api/") or full_path == "api":
+        raise HTTPException(status_code=404, detail="Not Found")
+    index_file = os.path.join(_FRONTEND_DIST, "index.html")
+    if os.path.isfile(index_file):
+        return FileResponse(index_file)
+    return Response(content="StepCheck API running. Start frontend dev server on port 5173.", media_type="text/plain")
+
